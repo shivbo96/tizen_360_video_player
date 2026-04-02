@@ -19,12 +19,12 @@ Built to mirror the `tvos_360_video_player` plugin architecture, sharing the sam
 
 ## Requirements
 
-| Requirement | Version |
-|---|---|
-| flutter-tizen | ≥ 2.10.0 |
-| Tizen SDK | ≥ 6.0 |
+| Requirement   | Version                       |
+|---------------|-------------------------------|
+| flutter-tizen | ≥ 2.10.0                      |
+| Tizen SDK     | ≥ 6.0                         |
 | Target device | Samsung Smart TV (Tizen 6.0+) |
-| OpenGL ES | 2.0 |
+| OpenGL ES     | 2.0                           |
 
 ---
 
