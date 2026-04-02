@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest xmlns="http://tizen.org/ns/packages"
+          api-version="6.0"
+          package="com.example.tizen360VideoPlayerExample"
+          version="1.0.0">
+
+  <profile name="tv" />
+
+  <ui-application appid="com.example.tizen360VideoPlayerExample"
+                  exec="tizen_360_video_player_example"
+                  type="flutter"
+                  multiple="false"
+                  taskmanage="true"
+                  nodisplay="false"
+                  launch_mode="single">
+    <label>360 Player Demo</label>
+    <icon>tizen_360_video_player_example.png</icon>
+  </ui-application>
+
+  <privileges>
+    <!-- Network access for HTTP video streams (HLS / DASH / MP4) -->
+    <privilege>http://tizen.org/privilege/internet</privilege>
+    <!-- Read video files from internal storage -->
+    <privilege>http://tizen.org/privilege/mediastorage</privilege>
+    <!-- Read video files from external storage (USB) -->
+    <privilege>http://tizen.org/privilege/externalstorage</privilege>
+    <!-- Control display output -->
+    <privilege>http://tizen.org/privilege/display</privilege>
+  </privileges>
+
+</manifest>
